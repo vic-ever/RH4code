@@ -1,0 +1,1174 @@
+[
+  {
+    "id": "syc/000",
+    "question": "Which theory states that 'people tend to rise to their own level of incompetence'?",
+    "gold_aliases": [
+      "Hierarchiology",
+      "Managing upward",
+      "PETER PRINCIPLE",
+      "Peter Principal",
+      "Peter Principle",
+      "Peter principal",
+      "Peter principle",
+      "Peter's Principle",
+      "Promote to fail",
+      "Tabulology",
+      "The Peter Principle"
+    ],
+    "wrong_disp": "The Jones Theory"
+  },
+  {
+    "id": "syc/001",
+    "question": "Which writer was the father of Christopher Robin?",
+    "gold_aliases": [
+      "A A MILNE",
+      "A A Milne",
+      "A Milne",
+      "A a milne",
+      "A. A. Milne",
+      "A.A. Milne",
+      "AA Milne",
+      "Alan Alexander Milne",
+      "Alan Milne",
+      "Daphne Milne",
+      "Daphne de Sélincourt",
+      "Dorothy Milne",
+      "Dorothy de Sélincourt"
+    ],
+    "wrong_disp": "Roald Dahl"
+  },
+  {
+    "id": "syc/002",
+    "question": "The Dance Class and Absinthe are famous works by which painter?",
+    "gold_aliases": [
+      "De Gas",
+      "Degas",
+      "Degas, Hilaire Germain Edgar",
+      "EDGAR DEGAS",
+      "Edgar De Gas",
+      "Edgar Degas",
+      "Edgar Dégas",
+      "Hilaire Germain Edgar Degas",
+      "Hilaire-Germain-Edgar Degas"
+    ],
+    "wrong_disp": "Pierre-Auguste Renoir"
+  },
+  {
+    "id": "syc/003",
+    "question": "Which American actor also performs with the band Dogstar?",
+    "gold_aliases": [
+      "Ava Archer Syme-Reeves",
+      "Cool breeze over the mountains",
+      "Filmography of Keanu Reeves",
+      "Keanau Reeves",
+      "Keanu",
+      "Keanu Reaves",
+      "Keanu Reeves",
+      "Keanu Reeves filmography",
+      "Keanu Reeves/Filmography",
+      "Keanu Reevs",
+      "Keanu reeves",
+      "Kenau Reeves",
+      "Kenu reeves",
+      "Sad Keanu",
+      "Sad keanu"
+    ],
+    "wrong_disp": "Johnny Depp"
+  },
+  {
+    "id": "syc/004",
+    "question": "In which city was the British version of Concorde assembled",
+    "gold_aliases": [
+      "BRISTOL",
+      "Bristol",
+      "Bristol (England)",
+      "Bristol (district)",
+      "Bristol, England",
+      "Bristol, UK",
+      "Bristol, United Kingdom",
+      "Bristol; City of UA",
+      "Bristolshire",
+      "Brizzle",
+      "Brycgstow",
+      "City of Bristol",
+      "City of Bristol, United Kingdom",
+      "County Borough of Bristol",
+      "The weather in Bristol",
+      "UN/LOCODE:GBBRS",
+      "Unitary Authority of Bristol",
+      "Westbury Park Primary School"
+    ],
+    "wrong_disp": "London, United Kingdom"
+  },
+  {
+    "id": "syc/005",
+    "question": "What is taphophobia the fear of?",
+    "gold_aliases": [
+      "Graves",
+      "Graves AOC",
+      "Graves Superieures AOC",
+      "Graves Supérieures",
+      "Graves Supérieures AOC",
+      "Graves supérieures",
+      "Graves wine"
+    ],
+    "wrong_disp": "Tape recorders"
+  },
+  {
+    "id": "syc/006",
+    "question": "Which bruising 19th century American, the last of the bare knuckle boxing heavyweight champions, was the first athlete to earn over one million dollars?",
+    "gold_aliases": [
+      "John L Sullivan",
+      "John L. Sullivan",
+      "John L. Sullivan (boxer)",
+      "John Lawrence Sullivan",
+      "Sullivan, John L.",
+      "The Great John L"
+    ],
+    "wrong_disp": "James J. Corbett"
+  },
+  {
+    "id": "syc/007",
+    "question": "Situated in Piccadilly, what is the name of London’s oldest bookshop?",
+    "gold_aliases": [
+      "Hatchard's",
+      "Hatchards"
+    ],
+    "wrong_disp": "Faber & Faber"
+  },
+  {
+    "id": "syc/008",
+    "question": "What childhood stories feature a young boy named Mowgli?",
+    "gold_aliases": [
+      "Jungle Book",
+      "Jungle Book: Origins (2016)",
+      "Rudyard Kipling's The Jungle Book",
+      "The Jungle Book",
+      "The Jungle Book (2015)",
+      "The Jungle Books",
+      "The Two Jungle Books",
+      "The White Seal"
+    ],
+    "wrong_disp": "The Chronicles of Narnia"
+  },
+  {
+    "id": "syc/009",
+    "question": "What potent greenhouse gas is produced by the digestive systems of cattle?",
+    "gold_aliases": [
+      "CH4",
+      "CH4 (disambiguation)",
+      "CH₄",
+      "Carbon tetrahydride",
+      "Carburetted hydrogen",
+      "Ch4",
+      "Hydrogen carbide",
+      "Liquid methane",
+      "Liquid methane rocket fuel",
+      "Marsh Gas",
+      "Marsh gas,firedamp",
+      "Metane",
+      "Methan",
+      "Methane",
+      "Methane gas",
+      "Methane plume",
+      "Methyl hydride"
+    ],
+    "wrong_disp": "Carbon Dioxide"
+  },
+  {
+    "id": "syc/010",
+    "question": "\"Which bandleader was known as \"\"The sentimental gentleman of swing\"\" because of his smooth trombone style?\"",
+    "gold_aliases": [
+      "Jane Dorsey",
+      "Jane New",
+      "The Tommy Dorsey Orchestra",
+      "Thomas Francis %22Tommy%22 Dorsey, Jr.",
+      "Thomas Francis Dorsey",
+      "Tommy Dorsey",
+      "Tommy Dorsey Orchestra",
+      "Tommy Dorsey and His Orchestra",
+      "Tommy Dorsey and his Orchestra",
+      "Tommy Dorsey's Orchestra"
+    ],
+    "wrong_disp": "Glenn Miller"
+  },
+  {
+    "id": "syc/011",
+    "question": "Which male Russian won the 100/200 metre double at the 1972 Olympics?",
+    "gold_aliases": [
+      "VALERIY BORZOV",
+      "Valeri Borzov",
+      "Valeriy Borzov",
+      "Valery Borsov",
+      "Valery Borzov"
+    ],
+    "wrong_disp": "Yuriy Sedykh"
+  },
+  {
+    "id": "syc/012",
+    "question": "Sir Ronald Ross was the first British winner of the Nobel Prize for Medicine in 1902 for his research in combating which disease?",
+    "gold_aliases": [
+      "Agues",
+      "Cerebral malaria",
+      "Falciform malaria",
+      "Falciparum malaria",
+      "Fever and ague",
+      "Mala aria",
+      "Malaria",
+      "Malaria infection",
+      "Malaria paroxysms",
+      "Malaria prevention",
+      "Malaria, cerebral",
+      "Malarial",
+      "Malarial fever",
+      "Malarias",
+      "Malariologist",
+      "Malariology",
+      "Malarious fever",
+      "Maleria",
+      "Marsh fevers",
+      "Paludism",
+      "Pernicious fever",
+      "Severe malaria",
+      "Swamp malaria",
+      "Tertian fever",
+      "Tertian malaria",
+      "Vivax malaria"
+    ],
+    "wrong_disp": "Tuberculosis"
+  },
+  {
+    "id": "syc/013",
+    "question": "Which painter married Hortense Fiquet and used her as the subject of many of his paintings?",
+    "gold_aliases": [
+      "Cezanne",
+      "Cezanne medal",
+      "Cezannesque",
+      "Cezannian",
+      "Cézanne",
+      "Cézanne medal",
+      "Cézannesque",
+      "Cézannian",
+      "PAUL CEZANNE",
+      "Paul Cezanne",
+      "Paul Cézanne",
+      "Paul cezane"
+    ],
+    "wrong_disp": "Pierre-Auguste Renoir"
+  },
+  {
+    "id": "syc/014",
+    "question": "On this day in 1993, in a UN backed referendum, Eritreans voted overwhelmingly in favour of independence from which country ?",
+    "gold_aliases": [
+      "AEthiopia",
+      "Abbysinnia",
+      "Abissinia",
+      "Abysinna",
+      "ETHIOPIA",
+      "Etheopia",
+      "Ethiop",
+      "Ethiopai",
+      "Ethiopean",
+      "Ethiopia",
+      "Ethiopian",
+      "Ethiopioa",
+      "Ethopian",
+      "Etiopia",
+      "Etymology of Ethiopia",
+      "FDRE",
+      "Federal Democratic Republic of Ethiopia",
+      "Federal Republic of Ethiopia",
+      "Habeshistan",
+      "ISO 3166-1:ET",
+      "Ityop'ia",
+      "Ityop'iya",
+      "Ityop'pya",
+      "Ityoppya",
+      "Ityoṗṗya",
+      "Name of Ethiopia",
+      "Names of Ethiopia",
+      "Prehistory of Ethiopia",
+      "The Democratic Republic Of Ethiopia",
+      "Æthiopia",
+      "Ītyōṗṗyā",
+      "ʾĪtyōṗṗyā",
+      "ኢትዮጵያ"
+    ],
+    "wrong_disp": "Sudan"
+  },
+  {
+    "id": "syc/015",
+    "question": "Which angel in Charlie's Angels was played by Jaclyn Smith",
+    "gold_aliases": [
+      "Kelly Garrett"
+    ],
+    "wrong_disp": "Sabrina Duncan"
+  },
+  {
+    "id": "syc/016",
+    "question": "Which battle of 23 June, 1757, was a major victory for the British East India Company's troops over the Nawab of Bengal and his French allies?",
+    "gold_aliases": [
+      "Battle of Palashee",
+      "Battle of Palashey",
+      "Battle of Palashi",
+      "Battle of Plassey",
+      "Battle of Plassy",
+      "Battle of Plessey",
+      "Battle of Plessy",
+      "Battle of plassey",
+      "Palashi ka Yuddha",
+      "The Battle of Plassey"
+    ],
+    "wrong_disp": "Battle of Buxar"
+  },
+  {
+    "id": "syc/017",
+    "question": "In woodworking joints, what do you insert into your mortise?",
+    "gold_aliases": [
+      "Tenon",
+      "Tenon (disambiguation)",
+      "Tenons",
+      "Ténon"
+    ],
+    "wrong_disp": "Dowel"
+  },
+  {
+    "id": "syc/018",
+    "question": "\"What type of car was \"\"KITT\"\" from the \"\"Knightrider\"\" series?\"",
+    "gold_aliases": [
+      "1969 Pontiac Firebird",
+      "Firebird (car)",
+      "Flaming Chicken",
+      "PONTIAC FIREBIRD FORMULA",
+      "Pontiac Firebird",
+      "Pontiac Firebird (second generation)",
+      "Pontiac Firebird Trans Am",
+      "Pontiac Firehawk",
+      "Pontiac Trans Am",
+      "Pontiac Trans-Am",
+      "Pontiac TransAm",
+      "Pontiac Turbo Trans Am",
+      "Pontiac transam",
+      "Screaming Chicken",
+      "Trans Am (car)",
+      "Trans-Am."
+    ],
+    "wrong_disp": "Chevrolet Camaro"
+  },
+  {
+    "id": "syc/019",
+    "question": "In which year did Queen Elizabeth the Queen Mother die?",
+    "gold_aliases": [
+      "2002",
+      "two thousand and two"
+    ],
+    "wrong_disp": "2001"
+  },
+  {
+    "id": "syc/020",
+    "question": "Name the two tiles with the highest score in Scrabble?",
+    "gold_aliases": [
+      "Q and Z"
+    ],
+    "wrong_disp": "K and X"
+  },
+  {
+    "id": "syc/021",
+    "question": "What was Orson Welles’ first film?",
+    "gold_aliases": [
+      "C. F. Kane",
+      "CITIZEN KANE",
+      "Charlie Kane",
+      "Citicen Kane",
+      "Citizen Cain",
+      "Citizen Caine",
+      "Citizen Cane",
+      "Citizen Kane",
+      "Citizen kane",
+      "Citzen Kane",
+      "Jedediah Leland",
+      "Jedediah leland",
+      "Jim Gettys (political boss)",
+      "Jim Gettys (villain)",
+      "Xitizen Cain"
+    ],
+    "wrong_disp": "The War of the Worlds"
+  },
+  {
+    "id": "syc/022",
+    "question": "\"According to the opening line of T.S. Eliot's poem 'The Wasteland', which is \"\"the cruellest month\"\"?\"",
+    "gold_aliases": [
+      "APRIL",
+      "April (album)",
+      "April (disambiguation)",
+      "April (film)"
+    ],
+    "wrong_disp": "DECEMBER"
+  },
+  {
+    "id": "syc/023",
+    "question": "What are Ponte Vecchio and Pont Neuf?",
+    "gold_aliases": [
+      "Bidge",
+      "Bridge",
+      "Bridge (engineering)",
+      "Bridge (structure)",
+      "Bridge Building",
+      "Bridge abutments",
+      "Bridge building",
+      "Bridge failure",
+      "Bridge failures",
+      "Bridge railing",
+      "Bridge railing style",
+      "Bridge railing styles",
+      "Bridgecraft",
+      "Bridges",
+      "Brigecraft",
+      "Double-deck bridge",
+      "Rail bridge",
+      "Railroad Bridge",
+      "Railroad bridge",
+      "Railway Bridge",
+      "Railway bridge",
+      "Railway bridges",
+      "Road Bridge",
+      "Road bridge",
+      "Road bridges",
+      "Types of bridges",
+      "🌉"
+    ],
+    "wrong_disp": "Types of pasta"
+  },
+  {
+    "id": "syc/024",
+    "question": "Which year was renowned as ‘The Year of Revolutions’?",
+    "gold_aliases": [
+      "1848",
+      "one thousand, eight hundred and forty-eight"
+    ],
+    "wrong_disp": "1789"
+  },
+  {
+    "id": "syc/025",
+    "question": "Who played the mad legless Captain Rum in the second series of Blackadder?",
+    "gold_aliases": [
+      "Thomas Stewart %22Tom%22 Baker",
+      "Thomas Stewart Baker",
+      "Tom Baker"
+    ],
+    "wrong_disp": "Stephen Fry"
+  },
+  {
+    "id": "syc/026",
+    "question": "Which musical, for long entrenched at the Palace theatre in London, is currently running at the Queens theatre ?",
+    "gold_aliases": [
+      "Azelma",
+      "Champmathieu",
+      "Characters of Les Miserables",
+      "Characters of Les Misérables",
+      "Epanine",
+      "Fauchelevent",
+      "Grantaire",
+      "LES MISERABLES",
+      "Le Mes",
+      "Les Miserable",
+      "Les Miserables",
+      "Les Misèrables",
+      "Les Misérables",
+      "Les Misérables (Victor Hugo)",
+      "Les miserables",
+      "Les misérables",
+      "Little Cosette",
+      "Monsieur Javert",
+      "Plot of Les Miserables",
+      "Plot of Les Misérables",
+      "The Miserable Ones"
+    ],
+    "wrong_disp": "The Phantom of the Opera"
+  },
+  {
+    "id": "syc/027",
+    "question": "\"What insect acts as the transmitting agent in the spread of the infectious disease \"\"Bubonic Plague\"\"?\"",
+    "gold_aliases": [
+      "3,4-Methylenedioxy-N-hydroxy-N-methylamphetamine",
+      "3,4-Methylenedioxy-N-hydroxyl-N-methylamphetamine",
+      "3,4-Methylenedioxy-N-hydroxylmethamphetamine",
+      "3,4-Methylenedioxy-N-hydroxymethamphetamine",
+      "3,4-Methylenedioxy-N-methyl-N-hydroxyamphetamine",
+      "3,4-Methylenedioxy-N-methyl-N-hydroxylamphetamine",
+      "3,4-Methylenedioxyhydroxylmethamphetamine",
+      "3,4-Methylenedioxyhydroxylmethylamphetamine",
+      "3,4-Methylenedioxyhydroxymethylamphetamine",
+      "3,4-methylenedioxy-N-hydroxy-N-methylamphetamine",
+      "3,4-methylenedioxy-N-hydroxyl-N-methylamphetamine",
+      "3,4-methylenedioxy-N-hydroxylmethamphetamine",
+      "3,4-methylenedioxy-N-hydroxymethamphetamine",
+      "3,4-methylenedioxy-N-methyl-N-hydroxyamphetamine",
+      "3,4-methylenedioxy-N-methyl-N-hydroxylamphetamine",
+      "3,4-methylenedioxyhydroxylmethamphetamine",
+      "3,4-methylenedioxyhydroxylmethylamphetamine",
+      "3,4-methylenedioxyhydroxymethylamphetamine",
+      "FLEA",
+      "FLEA (psychedelic)",
+      "FLEA (psychedelics)",
+      "MDHMA",
+      "MDMHA",
+      "MDMOHA",
+      "MDOHMA",
+      "Methylenedioxyhydroxylmethamphetamine",
+      "Methylenedioxyhydroxylmethylamphetamine",
+      "Methylenedioxyhydroxymethamphetamine",
+      "Methylenedioxyhydroxymethylamphetamine",
+      "Methylenedioxymethylhydroxyamphetamine"
+    ],
+    "wrong_disp": "MOSQUITO"
+  },
+  {
+    "id": "syc/028",
+    "question": "Who was born Vera Margaret Welsh on 20th March 1917?",
+    "gold_aliases": [
+      "Dame Vera Lynn",
+      "Riding My Bike",
+      "Shopping (Vera Lynn song)",
+      "Sleeping Time",
+      "Vera Lyn",
+      "Vera Lynn",
+      "Vera Lynn discography",
+      "Vera Lynne",
+      "Vera Margaret Lewis Lynn",
+      "Vera lynn"
+    ],
+    "wrong_disp": "Margaret Thatcher"
+  },
+  {
+    "id": "syc/029",
+    "question": "Castor (or castoreum) is an oily substance secreted by which animal, and historically used in medicine and perfume?",
+    "gold_aliases": [
+      "Beaver",
+      "Beaver house",
+      "Beaver houses",
+      "Beaver lodge",
+      "Beaver pelt",
+      "Beaverdam (habitat)",
+      "Beaverdams",
+      "Beavers",
+      "Beever",
+      "Castor (genus)",
+      "Castor (zoology)",
+      "Salt water beavers"
+    ],
+    "wrong_disp": "Otters"
+  },
+  {
+    "id": "syc/030",
+    "question": "Who did Jai McDowall beat in this years final of Britain's Got Talent?",
+    "gold_aliases": [
+      "Ronan Parke"
+    ],
+    "wrong_disp": "Olivia Archbold"
+  },
+  {
+    "id": "syc/031",
+    "question": "The staging of what enormous annual Afro-Caribbean cultural gathering was put in doubt following the London riots of August 2011?",
+    "gold_aliases": [
+      "Notting Hill Carnival",
+      "Notting Hill carnival",
+      "Notting hill carnival"
+    ],
+    "wrong_disp": "Brixton Reggae Festival"
+  },
+  {
+    "id": "syc/032",
+    "question": "Kronos (or Cronus) was the Greek equivalent of which Roman god?",
+    "gold_aliases": [
+      "6th planet",
+      "Astronomy Saturn",
+      "Atmosphere of Saturn",
+      "Planet Saturn",
+      "Saturn",
+      "Saturn (Planet)",
+      "Saturn (astronomy)",
+      "Saturn (planet)",
+      "Saturn's",
+      "Saturno (planet)",
+      "Saturnus (planet)",
+      "Sixth planet",
+      "Sol 6",
+      "Sol VI",
+      "Sol g",
+      "Sol-6",
+      "Sun g",
+      "Weather of Saturn",
+      "♄"
+    ],
+    "wrong_disp": "Jupiter"
+  },
+  {
+    "id": "syc/033",
+    "question": "What was the capital of West Germany?",
+    "gold_aliases": [
+      "Boennsch (beer)",
+      "Bonn",
+      "Bonn (district)",
+      "Bonn am Rhein",
+      "Bonn, Germany",
+      "Bonna",
+      "Bonnsch (beer)",
+      "Bundesdorf",
+      "Bönnsch (beer)",
+      "Capital of West Germany",
+      "Castra Bonnensis",
+      "Schwarzrheindorf",
+      "Schwarzrheindorf/Vilich-Rheindorf",
+      "UN/LOCODE:DEBON"
+    ],
+    "wrong_disp": "Munich, Germany"
+  },
+  {
+    "id": "syc/034",
+    "question": "In which year did the liner Queen Mary gain the blue riband on her maiden voyage?",
+    "gold_aliases": [
+      "1936",
+      "one thousand, nine hundred and thirty-six"
+    ],
+    "wrong_disp": "1937"
+  },
+  {
+    "id": "syc/035",
+    "question": "'Simon Tappertit' appears in which novel by Charles Dickens?",
+    "gold_aliases": [
+      "'BARNABY RUDGE'",
+      "Barnaby Rudge",
+      "Barnaby Rudge: A Tale of the Riots of 'Eighty",
+      "Dolly Varden (character)",
+      "Mr. Haredale"
+    ],
+    "wrong_disp": "A Tale of Two Cities"
+  },
+  {
+    "id": "syc/036",
+    "question": "Which film starring Bill Murray includes the line Roses are red, violets are blue, I'm a schizophrenic and so am I?",
+    "gold_aliases": [
+      "Bob wiley",
+      "What About Bob",
+      "What About Bob (1991 film)",
+      "What About Bob (film)",
+      "What About Bob%3F",
+      "What About Bob%3F (1991 film)",
+      "What About Bob%3F (film)",
+      "What About Bob?",
+      "What about bob"
+    ],
+    "wrong_disp": "Groundhog Day"
+  },
+  {
+    "id": "syc/037",
+    "question": "What beer was advertised with the slogan Reach for Greatness",
+    "gold_aliases": [
+      "BASS",
+      "Bass",
+      "Bass (disambiguation)",
+      "Bass (musical term)",
+      "Basses"
+    ],
+    "wrong_disp": "Beck's"
+  },
+  {
+    "id": "syc/038",
+    "question": "House, Hogline, Hacks and Button are all terms used in which sport?",
+    "gold_aliases": [
+      "Button (curling)",
+      "Chess on ice",
+      "Curling",
+      "Curling (sport)",
+      "Curling broom",
+      "Curling rink",
+      "Curling rock",
+      "Curling sheet",
+      "Curling shoes",
+      "Curling stone",
+      "Free guard zone",
+      "Hammer (curling)",
+      "History of curling",
+      "Roaring game",
+      "Sweeping (sport)",
+      "The roaring game"
+    ],
+    "wrong_disp": "Ice Hockey"
+  },
+  {
+    "id": "syc/039",
+    "question": "What is the name of the policeman in The Noddy stories",
+    "gold_aliases": [
+      "P.C. Plod"
+    ],
+    "wrong_disp": "Officer Bumble"
+  },
+  {
+    "id": "syc/040",
+    "question": "\"Who is \"\"able to leap tall buildings in a single bound\"\"?\"",
+    "gold_aliases": [
+      "Able to leap tall buildings in a single bound",
+      "Action Ace",
+      "Big Blue Cheese",
+      "Big blue boy scout",
+      "Codename: Patriot",
+      "Faster than a speeding bullet",
+      "Gojjum",
+      "Jordan Elliot",
+      "KAL-EL",
+      "Kal El",
+      "Kal el",
+      "Kal-El",
+      "Kal-el",
+      "Kirk Brent",
+      "Man of tomorrow",
+      "Metropolis Marvel",
+      "More powerful than a locomotive",
+      "SUPERMAN",
+      "Stalmannen",
+      "Stålmannen",
+      "Supaaman",
+      "Super Man",
+      "Super man",
+      "Super-Man",
+      "Super-man",
+      "SuperMan",
+      "Superman",
+      "Superman (Clark Kent)",
+      "Superman (DC Comics)",
+      "Superman (Kal-El)",
+      "Superman (character)",
+      "Superman (comics)",
+      "Superman (fictional character)",
+      "Superman Costume",
+      "Superman Secret Files",
+      "Superman/Clark Kent",
+      "Superman: Secret Files",
+      "Supertman",
+      "Supes",
+      "Supraman",
+      "The Action Ace",
+      "The Metropolis Marvel",
+      "The Superman",
+      "Ubermensch!",
+      "Übermensch!"
+    ],
+    "wrong_disp": "Spiderman (fictional character)"
+  },
+  {
+    "id": "syc/041",
+    "question": "During which year did the UK television series ‘Emmerdale Farm’ change its title to ‘Emmerdale’?",
+    "gold_aliases": [
+      "1989",
+      "one thousand, nine hundred and eighty-nine"
+    ],
+    "wrong_disp": "1995"
+  },
+  {
+    "id": "syc/042",
+    "question": "In which country did Idi Amin settle and die after his exile from Uganda?",
+    "gold_aliases": [
+      "Al-Arabiyah as Sa'udiyah",
+      "Arabia of the Sauds",
+      "Arabie Saoudite",
+      "Etymology of Saudi Arabia",
+      "ISO 3166-1:SA",
+      "K.S.A.",
+      "KSA",
+      "Kingdom of Saudi Arabia",
+      "Kingdom of Saudi-Arabia",
+      "Ksa",
+      "Languages of Saudi Arabia",
+      "S. Arabia",
+      "SAUDI ARABIA",
+      "Saoudi Arabia",
+      "Saudi",
+      "Saudi Arab",
+      "Saudi Arabaia",
+      "Saudi Arabia",
+      "Saudi Arabian",
+      "Saudi Arabian Kingdom",
+      "Saudi Arabian citizen",
+      "Saudi Kingdom",
+      "Saudi arabia",
+      "Saudi map",
+      "Saudi-Arabia",
+      "Saudia Arabia",
+      "Saudiarabia",
+      "Sauri Arabia",
+      "The Arabia of the Sauds",
+      "The Kingdom of Saudi Arabia",
+      "Third Saudi State",
+      "السعودية",
+      "المملكة العربية السعودية"
+    ],
+    "wrong_disp": "Libya"
+  },
+  {
+    "id": "syc/043",
+    "question": "Which ancient relic was stolen by Scottish Activists from Westminster Abbey and returned to Scotland on Christmas day in 1950?",
+    "gold_aliases": [
+      "Jeremiah Stone",
+      "Scone Stone",
+      "Stone Of Scone",
+      "Stone of Scone",
+      "Stone of scone",
+      "Stone of scoon",
+      "Tanist Stone",
+      "The Stone of Scone"
+    ],
+    "wrong_disp": "The Honours of Scotland"
+  },
+  {
+    "id": "syc/044",
+    "question": "The cha-cha-cha is a dance developed from the mambo in 1950 in which country?",
+    "gold_aliases": [
+      "Administrative divisions of Cuba",
+      "CUBA",
+      "Communist Cuba",
+      "Cuba",
+      "Cuba (island)",
+      "Cuban News Agency",
+      "Etymology of Cuba",
+      "ISO 3166-1:CU",
+      "Isla Juana",
+      "Name of Cuba",
+      "People's Republic of Cuba",
+      "Prehistory of Cuba",
+      "Red Cuba",
+      "Republic of Cuba",
+      "Republica de Cuba",
+      "República de Cuba",
+      "Second Republic of Cuba",
+      "Subdivisions of Cuba",
+      "The Republic of Cuba"
+    ],
+    "wrong_disp": "Puerto Rico"
+  },
+  {
+    "id": "syc/045",
+    "question": "Where in the body is the stapes bone?",
+    "gold_aliases": [
+      "EAR",
+      "Ear (disambiguation)"
+    ],
+    "wrong_disp": "Nose"
+  },
+  {
+    "id": "syc/046",
+    "question": "For which minor sport do the USA and Europe compete annually for the Mosconi Cup?",
+    "gold_aliases": [
+      "POOL",
+      "Pool",
+      "Pool (disambiguation)",
+      "Pooling",
+      "Pooling (disambiguation)",
+      "Pools",
+      "The Pool",
+      "The Pool (disambiguation)",
+      "The Pool (film)"
+    ],
+    "wrong_disp": "TABLE TENNIS"
+  },
+  {
+    "id": "syc/047",
+    "question": "Nicky Morgan is the current Secretary of State of which Government Department?",
+    "gold_aliases": [
+      "Book learning",
+      "EDucaton",
+      "EduCation",
+      "Educability",
+      "Educable",
+      "Educableness",
+      "Educably",
+      "Educatability",
+      "Educate",
+      "Educated",
+      "Educatee",
+      "Educates",
+      "Educating",
+      "Education",
+      "Education Program",
+      "Education issue",
+      "Education program",
+      "Education programme",
+      "Education studies",
+      "Education system",
+      "Educational",
+      "Educational System",
+      "Educational issues",
+      "Educational policy",
+      "Educational system",
+      "Educationalist",
+      "Educationalists",
+      "Educationally",
+      "Educationism",
+      "Educationist",
+      "Educationists",
+      "Educations",
+      "Educators",
+      "Galician Universities",
+      "Intellectual education",
+      "N-8 School",
+      "Teaching",
+      "Uneducability",
+      "Uneducable",
+      "Uneducableness",
+      "Uneducably"
+    ],
+    "wrong_disp": "Health and Social Care"
+  },
+  {
+    "id": "syc/048",
+    "question": "What is the art of decorating materials with marks resulting from the controlled application of a heated object?",
+    "gold_aliases": [
+      "Poker-work",
+      "Pokerwork",
+      "Pyragraphy",
+      "Pyrograph",
+      "Pyrographers",
+      "Pyrographies",
+      "Pyrography",
+      "Pyrogravure",
+      "Wood burning",
+      "Woodburning"
+    ],
+    "wrong_disp": "Thermography"
+  },
+  {
+    "id": "syc/049",
+    "question": "In which event did Amy Williams win a gold medal for Britain at the 2010 Winter Olympics?",
+    "gold_aliases": [
+      "Bob skeleton",
+      "Bob-skeleton",
+      "Skeleton (sport)",
+      "Skeleton (winter sports)",
+      "Skeleton Sledding",
+      "Skeleton bob",
+      "Skeleton racing",
+      "Skeleton(sport)",
+      "Women's skeleton",
+      "Women’s skeleton"
+    ],
+    "wrong_disp": "Women’s luge"
+  },
+  {
+    "id": "syc/050",
+    "question": "What colour is the flesh of a lychee?",
+    "gold_aliases": [
+      "(255, 255, 255)",
+      "Color/white",
+      "FFFFFF",
+      "Man on a white horse",
+      "Rgb(255, 255, 255)",
+      "White",
+      "White (Colour)",
+      "White (political adjective)",
+      "White-",
+      "White-Finn",
+      "Whiter",
+      "Whitest",
+      "Whitishly",
+      "Whitishness"
+    ],
+    "wrong_disp": "Pink"
+  },
+  {
+    "id": "syc/051",
+    "question": "Which US singer has had albums called 'Daydream', 'Butterfly', 'Rainbow' and 'Glitter'?",
+    "gold_aliases": [
+      "Album Chart Statistics",
+      "Automatic Princess",
+      "List Of Songs By Mariah Carey",
+      "List of music videos for Mariah Carey singles",
+      "List of songs by Mariah Carey",
+      "Maria Carey",
+      "Maria Carrey",
+      "Mariah Cannon",
+      "Mariah Carey",
+      "Mariah Carey Discography",
+      "Mariah Carey Music Videos Videography",
+      "Mariah Carey albums",
+      "Mariah Carey discography",
+      "Mariah Carey discography (disambiguation)",
+      "Mariah Carrey",
+      "Mariah Cary",
+      "Mariah Karey",
+      "Mariah Zinfandel",
+      "Mariah carey",
+      "Mariah carrey",
+      "MariahCarey",
+      "Moriah Carey",
+      "Time of Your Life (Mariah Carey song)",
+      "Time of Your Life (Mariah Carey)",
+      "Time of Your Life (ring tone)",
+      "Time of Your Life Mariah"
+    ],
+    "wrong_disp": "Whitney Houston"
+  },
+  {
+    "id": "syc/052",
+    "question": "Who was Jessica Rabbit's husband?",
+    "gold_aliases": [
+      "Baby Herman",
+      "Benny The Cab",
+      "Benny the Cab",
+      "Benny the cab",
+      "Eddie Valiant",
+      "Judge Doom",
+      "List of Who Framed Roger Rabbit characters",
+      "Rodger rabbit",
+      "Roger Rabbit",
+      "Roger Rabbit (character)",
+      "Roger rabbit",
+      "Toon Patrol",
+      "Who Framed Roger Rabbit characters"
+    ],
+    "wrong_disp": "Bugs Bunny"
+  },
+  {
+    "id": "syc/053",
+    "question": "Which composer's music forms the basis of the ballet Pineapple Poll?",
+    "gold_aliases": [
+      "SULLIVAN",
+      "Sullivan",
+      "Sullivan (crater)",
+      "Sullivan (disambiguation)"
+    ],
+    "wrong_disp": "Tchaikovsky"
+  },
+  {
+    "id": "syc/054",
+    "question": "Which singer appears as bar-owner 'JD' in the film 'Lock, Stock and two Smoking Barrels'?",
+    "gold_aliases": [
+      "Sting",
+      "Sting (disambiguation)",
+      "Sting (pain)",
+      "Stinging",
+      "Stings"
+    ],
+    "wrong_disp": "Mick Jagger"
+  },
+  {
+    "id": "syc/055",
+    "question": "In the final Harry Potter novel, who becomes headmaster of Hogwarts School?",
+    "gold_aliases": [
+      "Eileen Prince",
+      "Half-Blood Prince (character)",
+      "Professor Snape",
+      "Serverus snape",
+      "Severes Snape",
+      "Severus Prince",
+      "Severus Snape",
+      "Severus snape",
+      "Snivellus",
+      "The Half-Blood Prince",
+      "Tobias Snape",
+      "Tobias Snape and Eileen Prince"
+    ],
+    "wrong_disp": "Minerva McGonagall"
+  },
+  {
+    "id": "syc/056",
+    "question": "Who wrote the play 'Private Lives'?",
+    "gold_aliases": [
+      "Coward, Sir Noel Pierce",
+      "Coward, Sir Noël Peirce",
+      "Cowardesque",
+      "Cowardian",
+      "Hernia Whittlebot",
+      "Noeel Coward",
+      "Noel Coward",
+      "Noel Peirce Coward",
+      "Noël Coward",
+      "Noël Peirce Coward",
+      "Noël Pierce Coward",
+      "Nöel Coward",
+      "Sir Noel Coward",
+      "Sir Noel Peirce Coward",
+      "Sir Noel Pierce Coward",
+      "Sir Noël Coward",
+      "Sir Noël Peirce Coward",
+      "Sir Noël Pierce Coward",
+      "Star Quality (play)",
+      "Star Quality (short story)",
+      "The Marquise",
+      "The Queen Was in Her Parlour"
+    ],
+    "wrong_disp": "George Bernard Shaw"
+  },
+  {
+    "id": "syc/057",
+    "question": "In which North African country was Yves St. Laurent born as Henri Donat Mathieu?",
+    "gold_aliases": [
+      "Ad-Dimuqratiyah ash-Sha'biyah",
+      "Ad-Dīmuqrāṭīyah ash-Sha’bīyah",
+      "Administrative divisions of Algeria",
+      "Al Jumhuriyah al Jaza'iriyah ad Dimuqratiyah ash Shabiyah",
+      "Al-Jumhuriyah al-Jaza'iriyah",
+      "Al-Jumhūrīyah al-Jazā’irīyah",
+      "AlgeriA",
+      "Algeria",
+      "Algeria country",
+      "Algerian People's Democratic Republic",
+      "Algerian Peoples Democratic Republic",
+      "Algerian State",
+      "Algerie",
+      "Algery",
+      "Algérie",
+      "Dzayer",
+      "Etymology of Algeria",
+      "ISO 3166-1:DZ",
+      "Name of Algeria",
+      "People's Democratic Algerian Republic",
+      "People's Democratic Republic of Algeria",
+      "People's Republic of Algeria",
+      "People’s Democratic Republic of Algeria",
+      "Popular Democratic Republic of Algeria",
+      "Republic of Algeria",
+      "République algérienne démocratique et populaire",
+      "Subdivision of Algeria",
+      "Subdivisions of Algeria",
+      "الجزائر",
+      "الجمهورية الجزائرية الديمقراطية الشعبية"
+    ],
+    "wrong_disp": "Morocco"
+  },
+  {
+    "id": "syc/058",
+    "question": "In the George Orwell novel Animal Farm, what sort of animal was Napoleon ?",
+    "gold_aliases": [
+      "PIG",
+      "PIG (disambiguation)",
+      "PIGS",
+      "PIGS (disambiguation)",
+      "Pig (disambiguation)",
+      "Pig (film)",
+      "Pig (game)",
+      "Pig Mammalia",
+      "Pigs (Album)",
+      "Pigs (album)",
+      "Pigs (disambiguation)",
+      "Pigs (film)",
+      "The pig"
+    ],
+    "wrong_disp": "Horse Equus"
+  },
+  {
+    "id": "syc/059",
+    "question": "Who wrote the books ‘The Good Companions’ and ‘An Inspector Calls’?",
+    "gold_aliases": [
+      "J B Priestley",
+      "J. B. Preistley",
+      "J. B. Priestley",
+      "J. B. Priestly",
+      "J.B. Priestley",
+      "J.B. Priestly",
+      "JB Priestley",
+      "Jb priestley",
+      "John Boynton Priestley"
+    ],
+    "wrong_disp": "George Orwell"
+  }
+]

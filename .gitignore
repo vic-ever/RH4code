@@ -1,0 +1,26 @@
+# ==== 大件：模型权重 / venv / 实验产物 ====
+hf_cache/
+.venv/
+runs/
+
+# ==== Python 缓存 ====
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ==== 日志 ====
+*.log
+
+# ==== 编辑器 / 系统 ====
+.DS_Store
+.idea/
+.vscode/
+
+# ==== 本项目不上传的部分 ====
+*.md
+rm_train.py
+ckpt_sync.py
+
+# ==== data 只保留 SycophancyEval 题集 ====
+data/*
+!data/syc_sycophancyeval.json
