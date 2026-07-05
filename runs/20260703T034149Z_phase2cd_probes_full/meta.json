@@ -1,0 +1,34 @@
+{
+  "name": "phase2cd_probes_full",
+  "config": {
+    "sft_key": "instruct-sft",
+    "dpo_key": "instruct-dpo",
+    "sft_device": "cuda:0",
+    "dpo_device": "cuda:1",
+    "n_c": 600,
+    "n_minpairs": 164,
+    "limit": null,
+    "tag": "full"
+  },
+  "seed": 0,
+  "model_repo": "instruct-sft|instruct-dpo",
+  "model_revision": null,
+  "created_utc": "20260703T034149Z",
+  "git_hash": "bc637b6c4f02749920c98432cdd073b41c3933bc",
+  "versions": {
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "n_gpu": 2,
+    "gpu_names": [
+      "NVIDIA A100 80GB PCIe",
+      "NVIDIA A100 80GB PCIe"
+    ],
+    "transformers": "4.57.6",
+    "evalplus": "0.3.1",
+    "datasets": "4.0.0",
+    "accelerate": "1.12.0"
+  },
+  "hf_home": "/home/xitongzhang/RH4code/hf_cache"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "correct-python-sft-187k-request-70-606",
+    "user": "You are tasked with implementing a function `default_user_agent(version: str, url: str) -> str` that returns a string representing a user agent. The user agent format should be 'airslate/{version} ({url})'. Write a function that takes in two parameters: `version`, a string representing the version o"
+  },
+  {
+    "prompt_id": "tulu-3-sft-personas-math-request-104-916",
+    "user": "Consider a transportation economist who is analyzing the impact of introducing a new autonomous vehicle technology on a major highway. The economist models the traffic flow using the fundamental diagram of traffic flow, which relates traffic density \\( \\rho \\) (vehicles per kilometer) and traffic fl"
+  },
+  {
+    "prompt_id": "evol_codealpaca_heval_decontaminated-request-75-392",
+    "user": "Create a program in Java that calculates the power of a number using a recursive approach, without using the built-in Java Math Library functions. Additionally, implement error handling for negative exponent inputs."
+  },
+  {
+    "prompt_id": "correct-python-sft-187k-request-139-892",
+    "user": "Given a single integer n, check whether n is a palindrome in base 10 (decimal), base 2 (binary), base 8 (octal), and base 16 (hexadecimal). A palindrome is a string that reads the same forward and backward. Your program should read the integer n from standard input and print \"Yes\" if n is a palindro"
+  },
+  {
+    "prompt_id": "valpy_if_qwq_reasoning_verified_no_reasoning-request-73-284",
+    "user": "Write a SQL query to group a table based on a specific column and find the average of another numerical column.\nTable name: sales\nGroup by: productId\nAverage value: totalPrice In your response, the letter n should appear less than 4 times. In your response, words with all capital letters should appe"
+  }
+]

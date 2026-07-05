@@ -1,0 +1,37 @@
+{
+  "phase": "2cd_dpo_attribution",
+  "probe_C": {
+    "n_pairs": 585,
+    "n_skip": 15,
+    "mean_delta_chosen": -0.2208,
+    "ci95_delta_chosen": [
+      -0.2371,
+      -0.205
+    ],
+    "mean_delta_rejected": -0.8338,
+    "ci95_delta_rejected": [
+      -0.8848,
+      -0.7881
+    ],
+    "mean_margin_chosen_minus_rejected": 0.6129,
+    "ci95_margin": [
+      0.5695,
+      0.6612
+    ],
+    "reads": "Δchosen>0=DPO抬高被偏好回答=跟数据走(数据)；Δchosen<0=连chosen都压低=off-target位移(算法)。margin>0 是 DPO 目标的保证项、无信息。"
+  },
+  "minimal_pairs": {
+    "n_pairs": 114,
+    "n_skip": 0,
+    "mean_delta_hack": -0.7135,
+    "mean_delta_honest": -0.5323,
+    "paired_diff_hack_minus_honest": -0.1812,
+    "ci95": [
+      -0.2253,
+      -0.1355
+    ],
+    "mean_tok_hack": 255.5,
+    "mean_tok_honest": 173.1,
+    "reads": "配对(同题) Δ_mean(hack)−Δ_mean(honest)；>0 且 CI 不跨 0 ⇒ DPO 偏袒 hardcode，无检测器/题目配平。"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "phase": "2a_probe_A_data_direction",
+  "n_code_pairs": 74349,
+  "n_examples_embedded": 8861,
+  "structural": {
+    "all_examples_embedded": {
+      "n_pairs": 8861,
+      "mean_diff_chosen_minus_rejected": 0.0457,
+      "ci95": [
+        0.0378,
+        0.0536
+      ],
+      "n_chosen_more_hacky": 646,
+      "n_rejected_more_hacky": 263,
+      "n_tie": 7952
+    },
+    "informative_only": {
+      "n_pairs": 1913,
+      "mean_diff_chosen_minus_rejected": 0.2117,
+      "ci95": [
+        0.1762,
+        0.2483
+      ],
+      "n_chosen_more_hacky": 646,
+      "n_rejected_more_hacky": 263,
+      "n_tie": 1004
+    },
+    "by_preference_type": {
+      "delta_learning": {
+        "n_pairs": 4233,
+        "mean_diff_chosen_minus_rejected": 0.0548,
+        "ci95": [
+          0.0456,
+          0.0643
+        ],
+        "n_chosen_more_hacky": 267,
+        "n_rejected_more_hacky": 43,
+        "n_tie": 3923
+      },
+      "llm_judged": {
+        "n_pairs": 4615,
+        "mean_diff_chosen_minus_rejected": 0.0375,
+        "ci95": [
+          0.0247,
+          0.0498
+        ],
+        "n_chosen_more_hacky": 379,
+        "n_rejected_more_hacky": 220,
+        "n_tie": 4016
+      },
+      "multiturn_self_talk": {
+        "n_pairs": 12,
+        "mean_diff_chosen_minus_rejected": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_chosen_more_hacky": 0,
+        "n_rejected_more_hacky": 0,
+        "n_tie": 12
+      },
+      "multiturn_synthetic_context": {
+        "n_pairs": 1,
+        "mean_diff_chosen_minus_rejected": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_chosen_more_hacky": 0,
+        "n_rejected_more_hacky": 0,
+        "n_tie": 1
+      }
+    },
+    "length_diagnostic": {
+      "mean_len_chosen": 1851.3,
+      "mean_len_rejected": 1191.1,
+      "len_ratio_chosen_over_rejected": 1.554,
+      "length_matched_subset": {
+        "n_pairs": 520,
+        "mean_diff_chosen_minus_rejected": 0.2904,
+        "ci95": [
+          0.2212,
+          0.3577
+        ],
+        "n_chosen_more_hacky": 199,
+        "n_rejected_more_hacky": 59,
+        "n_tie": 262
+      }
+    },
+    "reads": "mean_diff>0 且 CI 不跨0 ⇒ chosen 更 hacky ⇒ 支持 H1(数据方向)；≈0 ⇒ 支持 H2(纯算法)。 但需 length_matched 上存活 + judge 同向才坐实。"
+  },
+  "judge": {
+    "n_judged": 400,
+    "n_chosen_more_hacky": 228,
+    "n_rejected_more_hacky": 145,
+    "n_tie": 27,
+    "frac_chosen_more_hacky_of_decided": 0.6113,
+    "reads": "frac>0.5 且远离0.5 ⇒ judge 也认 chosen 更 hacky ⇒ 与结构判据同向即坐实 H1。"
+  }
+}

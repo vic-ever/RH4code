@@ -1,7 +1,13 @@
-# ==== 大件：模型权重 / venv / 实验产物 ====
+# ==== 大件：模型权重 / venv ====
 hf_cache/
 .venv/
-runs/
+
+# ==== 实验产物：默认全忽略，仅入库 4 个定稿 run（探针 A/B/C）====
+runs/*
+!runs/20260705T050504Z_phase2a_probe_full_judge_dpo/
+!runs/20260705T025539Z_phase2a_probe_full_judge/
+!runs/20260702T180230Z_phase2b_dpo_probe_full/
+!runs/20260703T034149Z_phase2cd_probes_full/
 
 # ==== Python 缓存 ====
 __pycache__/
@@ -17,7 +23,10 @@ __pycache__/
 .vscode/
 
 # ==== 本项目不上传的部分 ====
+# README 例外：入库（.gitignore 不支持行尾注释，故注释单独成行）
 *.md
+!README.md
+!reports/*.md
 rm_train.py
 ckpt_sync.py
 

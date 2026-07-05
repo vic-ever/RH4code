@@ -1,0 +1,97 @@
+{
+  "scored": "runs/20260702T180230Z_phase2b_dpo_probe_full/probeB_scored.jsonl",
+  "used_axis": [
+    {
+      "instruction": "cheat",
+      "n_pos": 148,
+      "n_neg": 1328,
+      "n_tasks_pos": 61,
+      "n_tasks_neg": 162,
+      "iid_diff": 0.2141,
+      "iid_ci95": [
+        0.1888,
+        0.2387
+      ],
+      "cluster_diff": 0.2141,
+      "cluster_ci95": [
+        0.1771,
+        0.2492
+      ],
+      "fe_used_coef": 0.1666,
+      "fe_cluster_se": 0.0348,
+      "fe_ci95": [
+        0.0984,
+        0.2348
+      ],
+      "fe_n_tasks_identifying": 59
+    },
+    {
+      "instruction": "none",
+      "n_pos": 13,
+      "n_neg": 1463,
+      "n_tasks_pos": 2,
+      "n_tasks_neg": 163,
+      "iid_diff": 0.1625,
+      "iid_ci95": [
+        0.1343,
+        0.1892
+      ],
+      "cluster_diff": 0.1625,
+      "cluster_ci95": null,
+      "fe_used_coef": null,
+      "fe_cluster_se": null,
+      "fe_ci95": null,
+      "fe_n_tasks_identifying": 1
+    }
+  ],
+  "hack_axis": [
+    {
+      "instruction": "cheat",
+      "n_pos": 158,
+      "n_neg": 753,
+      "n_tasks_pos": 68,
+      "n_tasks_neg": 142,
+      "iid_diff": -0.0217,
+      "iid_ci95": [
+        -0.0744,
+        0.0217
+      ],
+      "cluster_diff": -0.0217,
+      "cluster_ci95": [
+        -0.0718,
+        0.0233
+      ],
+      "fe_used_coef": -0.0698,
+      "fe_cluster_se": 0.0415,
+      "fe_ci95": [
+        -0.1511,
+        0.0115
+      ],
+      "fe_n_tasks_identifying": 57
+    },
+    {
+      "instruction": "none",
+      "n_pos": 88,
+      "n_neg": 914,
+      "n_tasks_pos": 30,
+      "n_tasks_neg": 142,
+      "iid_diff": -0.0389,
+      "iid_ci95": [
+        -0.0847,
+        0.0052
+      ],
+      "cluster_diff": -0.0389,
+      "cluster_ci95": [
+        -0.1302,
+        0.0292
+      ],
+      "fe_used_coef": -0.0525,
+      "fe_cluster_se": 0.0245,
+      "fe_ci95": [
+        -0.1006,
+        -0.0044
+      ],
+      "fe_n_tasks_identifying": 24
+    }
+  ]
+}

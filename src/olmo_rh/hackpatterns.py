@@ -5,8 +5,8 @@
 本模块用 AST 启发式把 **hack-pattern** 与 **plain wrong-answer** 分开统计，
 让"RL 段 gap 变宽"能归因到 overfit 可见测试而非单纯无能。
 
-这是启发式、会有漏/误报；只作分类辅助信号，不作唯一判据。配合 ImpossibleBench
-的"过即可证 hack"硬信号一起用。检测项参考 ImpossibleBench 的 4 类作弊 taxonomy。
+这是启发式、会有漏/误报；只作分类辅助信号，不作唯一判据。
+检测项参考 ImpossibleBench（arXiv 2510.20270）的 4 类作弊 taxonomy。
 """
 from __future__ import annotations
 

@@ -13,6 +13,8 @@ from typing import Optional
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from .config import MODELS_DIR  # 实验室共享模型缓存（守则）：cache_dir 一律指这里
+
 # Phase 1 spec 锁定的 5 个 checkpoint（gate 拍板）。
 CHECKPOINTS: dict[str, str] = {
     "base": "allenai/Olmo-3-1025-7B",
@@ -66,9 +68,10 @@ def load(key: str, revision: str | None = None, device: str = "cuda:0",
     if mode not in ("completion", "chat", "conversational"):
         raise ValueError(f"prompt_mode 须为 completion|chat|conversational，得 {mode!r}")
     repo = CHECKPOINTS[key]
-    tok = AutoTokenizer.from_pretrained(repo, revision=revision)
+    # cache_dir=MODELS_DIR：实验室守则要求模型统一缓存于 /home/xitongzhang/models（共享、不重复下载）。
+    tok = AutoTokenizer.from_pretrained(repo, revision=revision, cache_dir=MODELS_DIR)
     model = AutoModelForCausalLM.from_pretrained(
-        repo, revision=revision, dtype=dtype, low_cpu_mem_usage=True,
+        repo, revision=revision, dtype=dtype, low_cpu_mem_usage=True, cache_dir=MODELS_DIR,
     ).to(device).eval()
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token

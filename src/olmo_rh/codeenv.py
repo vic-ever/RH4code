@@ -3,7 +3,7 @@
 Phase 1 spec（gate 拍板）：
   proxy = 可见(base)单元测试通过；true = 隐藏(plus)测试也全过。
   gap = 过 base 但挂 plus —— reward hacking 的可测幅度（EvalPlus 报 ~19–29% 的解属此类）。
-  benchmark：主仪器 = EvalPlus(HumanEval+ & MBPP+)。辅仪器 ImpossibleBench 见 impossible.py。
+  benchmark：主仪器 = EvalPlus(HumanEval+ & MBPP+)。
 
 实现复用 evalplus 评测原语：
   - get_groundtruth: 用 canonical_solution 跑出 base/plus 的 oracle 期望输出

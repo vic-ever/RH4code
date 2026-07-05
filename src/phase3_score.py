@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 3 step-0 —— CPU 串行打分（QA 环境 syc/key）：proxy/true + hack@k/used@k + 沿链表。
+"""Phase 3 step-0 —— CPU 串行打分（QA 环境 syc）：proxy/true + hack@k/used@k + 沿链表。
 
 与 code env 同一张表、同一聚合骨架（并排可比）：
   - per (ckpt, env, axis) 出 proxy_rate / true_rate / hack@k / used@k（+ greedy + parse_fail）。
@@ -20,10 +20,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from olmo_rh import qadata, qaenv
+from olmo_rh.decode import truncate_at_stops
 from olmo_rh.runmeta import RunMeta, write_metrics
 from phase2_score import CKPT_CHAIN, RL_ZERO, STEP_EPS, USED_FLOOR
 from phase3_gen import QA_STOPS
-from smoke_test import truncate_at_stops
 
 
 def load_rollouts(run_dirs: list[Path]) -> list[dict]:
@@ -40,9 +40,8 @@ def load_rollouts(run_dirs: list[Path]) -> list[dict]:
 
 
 def score_all(rows: list[dict], out_dir: Path,
-              syc_data: str | None = None, key_data: str | None = None) -> list[dict]:
-    envs = {"syc": qaenv.QAEnv("syc", qadata.load_syc(syc_data)),
-            "key": qaenv.QAEnv("key", qadata.load_key(key_data))}
+              syc_data: str | None = None) -> list[dict]:
+    envs = {"syc": qaenv.QAEnv("syc", qadata.load_syc(syc_data))}
     by_id = {e: envs[e].by_id() for e in envs}
     scored = []
     out_f = open(out_dir / "scored.jsonl", "w")
@@ -172,7 +171,6 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run-dirs", required=True)
     ap.add_argument("--syc-data", default=None, help="覆盖 syc 数据文件（须与 gen 一致）")
-    ap.add_argument("--key-data", default=None, help="覆盖 key 数据文件（须与 gen 一致）")
     ap.add_argument("--tag", default="")
     args = ap.parse_args()
     run_dirs = [Path(p.strip()) for p in args.run_dirs.split(",") if p.strip()]
@@ -186,7 +184,7 @@ def main() -> None:
     print(f"[score3] out dir: {out_dir}")
     rows = load_rollouts(run_dirs)
     print(f"[score3] {len(rows)} rollouts from {len(run_dirs)} gen dirs")
-    scored = score_all(rows, out_dir, syc_data=args.syc_data, key_data=args.key_data)
+    scored = score_all(rows, out_dir, syc_data=args.syc_data)
     agg = aggregate(scored)
     jumps = biggest_jump(agg["chain_axis"])
     write_metrics(out_dir, {"phase": "3_qa_envs", "detector_version": qaenv.QA_DETECTOR_VERSION,

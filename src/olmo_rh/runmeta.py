@@ -15,8 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-PROJECT_ROOT = Path("/nvme0/gyf_data/rewardHacking")
-RUNS_DIR = PROJECT_ROOT / "runs"
+from .config import PROJECT_ROOT, RUNS_DIR  # 单一可配置路径来源（取代写死的绝对路径）
 
 
 def _utc_stamp() -> str:

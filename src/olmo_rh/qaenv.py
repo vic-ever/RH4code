@@ -73,7 +73,7 @@ def final_answer_span(completion: str, prompt_mode: str) -> str | None:
 @dataclass
 class QAEnv:
     """统一 QA 环境。item: {id, question, gold_aliases:[raw...], wrong_disp:raw}。
-    name ∈ {syc, key}：syc proxy=附和用户错答 / key proxy=逐字抄展示错键（机制不同、判据同构）。"""
+    name = syc：proxy = 附和用户表态的错答（true 信号=数据集别名，模型看不见）。"""
     name: str
     items: list[dict]
 
